@@ -1,0 +1,1 @@
+[[https://github.com/sergeveli/Pley/blob/main/img/Yelp.png|alt=dbschema]
